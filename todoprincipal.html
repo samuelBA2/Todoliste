@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo list</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" 
+crossorigin="anonymous" 
+referrerpolicy="no-referrer" />
+<link rel="stylesheet" href="todopolice.css">
+<link rel="stylesheet" href="todoprincipal.css">
+</head>
+<body>
+    <section class="left-bar">
+        <nav class="nav">
+            <h1>Menu</h1>
+            <div class="search-box">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input type="search" placeholder="Rechercher..."/>
+            </div>
+
+            <ul class="navlist">
+                <li>
+                    <i class="fa-solid fa-list-check"></i>
+                    <a href="#toutelestaches" class="nav-link active">Toutes les tâches</a>
+                    <p style="color: #ff6a2b;" id="nombre"></p>
+                </li>
+            </ul>
+
+            <footer>
+                <li>
+                    <i class="fa-solid fa-house"></i>
+                    <a href="todoaccueil.html">Accueil</a>
+                </li>
+            </footer>
+        </nav>
+    </section>
+
+    <section id="toutelestaches" class="right-bar active">
+        <div class="Touteslestaches">
+            <h1>Toutes les tâches</h1>
+        </div>
+        <div class="btn" id="tache">
+            <button id="btn">+</button>
+        </div>
+    </section>
+
+    <section id="tachetermine" class="right-bar">gfhgfugu</section>
+    <section id="calendrier" class="right-bar">ddsdsdsd</section>
+</body>
+<script src="todoliste.js"></script>
+</html>

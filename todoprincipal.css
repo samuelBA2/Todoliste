@@ -1,0 +1,290 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Inter, system-ui, sans-serif;
+  background: #f9fafb;
+  height: 100vh;
+  display: flex;
+}
+
+
+.left-bar {
+  width: 280px;
+  background: #ffffff;
+  border-left: 1px solid #e5e7eb; 
+  padding: 24px;
+  display: flex;
+}
+
+.nav {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.nav h1 {
+  color: #ff6a2b;
+  font-size: 32px;
+  margin-bottom: 13px;
+  padding: 20px;
+ 
+}
+
+.nav h1::after {
+  content: "";
+  display: block;
+  height: 1px;
+  background: #e5e7eb;
+  margin-top: 8px;
+}
+
+
+.search-icon {
+  position: absolute;
+  top: 74px;
+  left: 14px;
+  color: #9ca3af;
+}
+
+.nav input {
+  width: 100%;
+  padding: 12px 16px 12px 40px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  outline: none;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+.search-box {
+  position: relative;
+  width: 100%;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 12px 16px 12px 42px; 
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  outline: none;
+  font-size: 15px;
+}
+
+.search-box input:hover,
+.search-box input:focus {
+  border-color: #ff6a2b;
+  box-shadow: 0 0 0 3px rgba(255,106,43,0.15);
+}
+
+.search-icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: inherit;
+  pointer-events: none; 
+}
+
+.nav input:hover,
+.nav input:focus {
+  border-color: #ff6a2b;
+  box-shadow: 0 0 0 3px rgba(255,106,43,0.15);
+}
+
+
+.navlist {
+  list-style: none;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.navlist li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  color: #374151;
+  transition: background 0.2s, color 0.2s;
+}
+
+.navlist li a {
+  text-decoration: none;
+  color: inherit;
+  font-weight: 500;
+}
+
+.navlist li:hover {
+  background: #fff1ea;
+  color: #ff6a2b;
+}
+
+
+footer {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid #e5e7eb;
+}
+
+footer li {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  text-decoration: none;
+}
+footer li a{
+    text-decoration: none;
+    color: inherit;
+}
+
+footer li:hover {
+  background: #fff1ea;
+  color: #ff6a2b;
+  
+}
+
+
+.right-bar {
+  flex: 1;
+  padding: 40px;
+  background: #ffffff;
+}
+
+
+
+.Touteslestaches h1 {
+  color: #ff6a2b;
+  font-size: 32px;
+}
+
+
+.Touteslestaches {
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+
+.btn button{
+  margin-top: 32px;
+  width: 300px;
+  height: 300px;
+  border-radius: 24px;
+  border: none;
+  background: #ff6a2b;
+  color: #ffffff;
+  font-size: 100px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn button:hover {
+  transform: scale(1.02);
+  box-shadow: 0 16px 30px rgba(255,106,43,0.4);
+}
+
+
+nav li.active{
+    color: #ff6a2b;
+    background: #fff1ea;
+}
+.right-bar{
+    display: none;
+}
+.right-bar.active{
+    display: block;
+}
+
+.navlist li:has(.nav-link.active) {
+  background: #fff1ea; 
+}
+
+.navlist li:has(.nav-link.active) i,
+.navlist li:has(.nav-link.active) .nav-link {
+  color: #ff6a2b; 
+}
+
+
+#tache{
+  display: flex;
+  flex-wrap: wrap; 
+  gap: 15px;
+  align-items: flex-start;
+}
+.tacheCarre {
+  padding: 10px;
+  min-width: 200px;
+  max-width: 300px;
+  border-radius: 12px;
+  color: white;
+  word-wrap: break-word;
+}
+.tacheCarre textarea {
+  width: 100%;
+  resize: none;
+  border-radius: 8px;
+  padding: 8px;
+  border: none;
+  outline: none;
+}
+.tacheCarre p {
+  white-space: pre-wrap;
+}
+.tacheCarre button {
+  margin-top: 8px;
+  margin-left: 8px;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  display: inline-block;
+}
+.edit-btn {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+}
+#tache,
+#supprimer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+} 
+.tacheCarre {
+  padding: 15px;
+  margin-top:35px;
+  padding-right: px;
+  min-width: 200px;
+  max-width: 300px;
+  border-radius: 12px;
+  color: white;
+  position: relative;
+}
+.tacheCarre input[type="checkbox"] {
+  position: absolute;
+  top: 20px;
+  right: 8px;
+}
+.tacheCarre p{
+  white-space: pre-wrap;
+}
+.tacheCarre textarea {
+  width: 100%;
+  resize: none;
+  border-radius: 6px;
+  padding: 8px; 
+  border: none;
+  cursor: text;
+}
